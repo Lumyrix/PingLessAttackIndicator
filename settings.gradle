@@ -1,0 +1,12 @@
+pluginManagement {
+    repositories {
+        maven { url "https://maven.fabricmc.net/" }
+        maven { url "https://maven.minecraftforge.net/" }
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+
+rootProject.name = "PingLess Attack Indicator"
+
+include 'fabric-1.21.11', 'fabric-26.1-26.1.2', 'fabric-26.2', 'fabric-26.3', 'fabric-26.4'
